@@ -3,7 +3,7 @@ layout: project
 title: MAE3270 Final HW
 description: class project
 
-image: /assets/.pdf
+image: /assets/torquewrenchimprovedcad.pdf
 ---
 
 
