@@ -3,7 +3,7 @@ layout: project
 title: MAE3270 Final HW
 description: class project
 
-image: /assets/torquewrenchimprovedcad.pdf
+image: /assets/improvedcad-1.pdf
 ---
 
 
@@ -11,14 +11,14 @@ image: /assets/torquewrenchimprovedcad.pdf
 We are tasked with designing a torque wrench that fulfills requirements of having a 3/8 inch drive horizontally indicating torque wrench rated for 600 in-lbf. It also must sustain a fully reversed torque of T = 600 in-lbf for 100000 cycles, attain atleast a deflection of 1 inch, have safety factors of 2 for both yield or brittle failure and crack growth, and have a fatigue stress safety factor of 1.5. This must be done while balancing cost, weight, and environmental concerns.
 
 #### Baseline Calculations
-P = T/L = 600/16 = 37.5 lbf
-I = bh^3/12 = (0.5)(0.45^3)/(12) = 0.003797 in^4
-maximum normal stress = T(h/2)/I = 6T/bh^2 = 6(600)/(0.5)(0.45^2) = 35556 psi = 35.56 ksi
+P = T/L = 600/16 = 37.5 lbf  
+I = bh^3/12 = (0.5)(0.45^3)/(12) = 0.003797 in^4  
+maximum normal stress = T(h/2)/I = 6T/bh^2 = 6(600)/(0.5)(0.45^2) = 35556 psi = 35.56 ksi  
 deflection = PL^3/3EI = TL^2/3EI = (600)(16^2)/3(32*10^6)(0.003797) = 0.421 in
 
 #### Baseline FEM
-/assets/torquewrenchbaselinedeformation.pdf
-/assets/torquewrenchbaselinestress.pdf
+/assets/baselinedeformation-1.png
+/assets/baselinestress-1.png
 
 #### Baseline Reflection
 The simulated maximum normal stress was higher than calculated, with a value of 47.4 ksi. Sharp corners at the square drive-to-handle junction and localized fixed-support constraints create steep stress concentrations that inflate peak FEA stress well above nominal beam theory. In addition, mesh discretization around those corners—or unintended load, moment-arm, or unit mismatches—can push the solver's peak stress significantly higher than hand calculations.
@@ -29,13 +29,13 @@ I changed the design to have a height of 0.4 in and a width of 20 in.
 
 
 #### Improved Design Details
-/assets/torquewrenchimprovedcad.pdf
+/assets/improvedcad-1.png
 I chose the material to be 17-4 PH stainless steel, as it allows the deformation to be greater than 1 in without failure occurring. The Young's modulus is 197 GPa with a Poisson's ratio of 0.272.
 
 #### Improved Design FEM
 I had the fixed support be placed on the drive post, while the force of 37.5 lbf was applied to the end of the handle.
-/assets/torquewrenchimproveddeformation.pdf
-/assets/torquewrenchimprovedstress.pdf
+/assets/improveddeformation-1.png
+/assets/improvedstress-1.png
 Total volume is around 4.07 in^3 with a weight of 1.14 lb. This results in an estimated cost of $4.00 - $6.85 USD. The material is extremely recyclable, is easy to machine, and has very good corrosion resistance.
 
 #### Improved Reflection
