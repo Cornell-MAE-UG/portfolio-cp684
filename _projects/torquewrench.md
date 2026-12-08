@@ -3,7 +3,7 @@ layout: project
 title: MAE3270 Final HW
 description: class project
 
-image: /assets/improvedcad-1.pdf
+image: /assets/improvedcad-1.png
 ---
 
 
@@ -33,13 +33,17 @@ maximum normal stress = T(h/2)/I = 6T/bh^2 = 6(600)/(0.5)(0.40^2) = 45000 psi = 
 deflection = PL^3/3EI = TL^2/3EI = (600)(20^2)/3(28.57*10^6)(0.002667) = 1.050 in
 
 #### Improved Design Details
-/assets/improvedcad-1.png
+![Improved CAD Design]({{ '/assets/improvedcad-1.png' | relative_url }})
+
 I chose the material to be 17-4 PH stainless steel, as it allows the deformation to be greater than 1 in without failure occurring. The Young's modulus is 197 GPa with a Poisson's ratio of 0.272.
 
 #### Improved Design FEM
 I had the fixed support be placed on the drive post, while the force of 37.5 lbf was applied to the end of the handle.
-/assets/improveddeformation-1.png
-/assets/improvedstress-1.png
+
+![Improved Deformation]({{ '/assets/improveddeformation-1.png' | relative_url }})
+
+![Improved Stress]({{ '/assets/improvedstress-1.png' | relative_url }})
+
 Total volume is around 4.07 in^3 with a weight of 1.14 lb. This results in an estimated cost of $4.00 - $6.85 USD. The material is extremely recyclable, is easy to machine, and has very good corrosion resistance.
 
 #### Improved Reflection
