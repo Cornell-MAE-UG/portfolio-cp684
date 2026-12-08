@@ -17,8 +17,9 @@ maximum normal stress = T(h/2)/I = 6T/bh^2 = 6(600)/(0.5)(0.45^2) = 35556 psi = 
 deflection = PL^3/3EI = TL^2/3EI = (600)(16^2)/3(32*10^6)(0.003797) = 0.421 in
 
 #### Baseline FEM
-/assets/baselinedeformation-1.png
-/assets/baselinestress-1.png
+![Baseline Deformation]({{ '/assets/baselinedeformation-1.png' | relative_url }})
+
+![Baseline Stress]({{ '/assets/baselinestress-1.png' | relative_url }})
 
 #### Baseline Reflection
 The simulated maximum normal stress was higher than calculated, with a value of 47.4 ksi. Sharp corners at the square drive-to-handle junction and localized fixed-support constraints create steep stress concentrations that inflate peak FEA stress well above nominal beam theory. In addition, mesh discretization around those corners—or unintended load, moment-arm, or unit mismatches—can push the solver's peak stress significantly higher than hand calculations.
@@ -26,7 +27,10 @@ The simulated deformation was 0.460 inches, which is slightly larger than the ca
 
 #### Improved Design Calculations
 I changed the design to have a height of 0.4 in and a width of 20 in.
-
+P = T/L = 600/20 = 30.0 lbf  
+I = bh^3/12 = (0.5)(0.40^3)/(12) = 0.002667 in^4  
+maximum normal stress = T(h/2)/I = 6T/bh^2 = 6(600)/(0.5)(0.40^2) = 45000 psi = 45.00 ksi
+deflection = PL^3/3EI = TL^2/3EI = (600)(20^2)/3(28.57*10^6)(0.002667) = 1.050 in
 
 #### Improved Design Details
 /assets/improvedcad-1.png
