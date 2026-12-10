@@ -3,7 +3,7 @@ layout: project
 title: MAE3260 Sailboat System Design
 description: class project
 
-image: /assets/sailboatfbd.pdf
+image: /assets/sailboatfbd.png
 ---
 
 

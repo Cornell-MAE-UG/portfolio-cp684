@@ -3,7 +3,7 @@ layout: project
 title: ENGRD 2210 Turbine Analysis
 description: class project
 
-image: /assets/turbine.pdf
+image: /assets/turbine.png
 ---
 
 

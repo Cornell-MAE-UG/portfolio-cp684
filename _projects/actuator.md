@@ -3,7 +3,7 @@ layout: project
 title: ENGRD 2020 Actuator
 description: class project
 
-image: /assets/actuator.pdf
+image: /assets/actuator.png
 ---
 
 
