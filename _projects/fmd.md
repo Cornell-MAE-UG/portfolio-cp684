@@ -26,7 +26,7 @@ I disassembled an Alcatel Vacuum Pump and analyzed the mechanical design for opt
 
 <div class="video-container">
   <iframe
-    src="https://www.youtube.com/embed/pUV-y2wImSM"
+    src="https://youtu.be/SJGJVwIuE8s?si=_yL98KEv7qfVEBU-"
     title="Dissection Video"
     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
     allowfullscreen>
